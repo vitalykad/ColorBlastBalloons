@@ -304,6 +304,10 @@ public class GameManager : MonoBehaviour
         // Debug Force Level — отладочный обход для тестирования конкретного уровня из инспектора.
         // Clamp на случай если номер (сохранённый прогресс или инспектор) указывает за пределы
         // реально существующих уровней (например игрок прошёл последний уровень).
+        // Страховка: в обычной (не Development) сборке отладочные настройки сцены не действуют никогда —
+        // даже если в сборку случайно попала тестовая сцена. Старт — с сохранённого прогресса (новый игрок — с 1-го).
+        if (!Debug.isDebugBuild) { _debugForceLevel = false; _debugTestLevel = 0; }
+
         _levelNumber = _debugForceLevel
             ? ClampToExistingLevel(_levelNumber)
             : ClampToExistingLevel(LevelProgress.MaxUnlocked);
@@ -880,6 +884,8 @@ public class GameManager : MonoBehaviour
 
     private void SaveLevelProgress(int stars)
     {
+        // В отладочном режиме (выбор уровня стрелками/из инспектора) прогресс игрока не трогаем
+        if (_debugForceLevel || _debugTestLevel > 0) return;
         LevelProgress.SaveResult(_levelNumber, stars);
     }
 

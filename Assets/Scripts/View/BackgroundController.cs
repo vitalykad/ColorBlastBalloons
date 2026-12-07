@@ -215,7 +215,6 @@ public class BackgroundController : MonoBehaviour
             SpawnCloud(startX, randomY: true);
         }
 
-        Debug.Log($"[BackgroundController] Облаков создано: {_clouds.Count}");
     }
 
     private void SpawnCloud(float x, bool randomY)
@@ -290,11 +289,7 @@ public class BackgroundController : MonoBehaviour
     /// </summary>
     public void InitWind()
     {
-        if (!_windEnabled)
-        {
-            Debug.Log("[BackgroundController] Ветер выключен (_windEnabled = false)");
-            return;
-        }
+        if (!_windEnabled) return;
         if (_gridManager == null)
         {
             Debug.LogWarning("[BackgroundController] Grid Manager не назначен — ветер не работает!");
@@ -324,7 +319,6 @@ public class BackgroundController : MonoBehaviour
             };
         }
 
-        Debug.Log($"[BackgroundController] Ветер инициализирован: {cols}×{rows} шариков");
     }
 
     private void UpdateWind()
