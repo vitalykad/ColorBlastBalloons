@@ -411,17 +411,36 @@ public class GameManager : MonoBehaviour
         return Sprite.Create(tex, new Rect(0, 0, size, size), new Vector2(0.5f, 0.5f), 100f);
     }
 
-    /// <summary>Сколько уровней реально лежит в Resources — для защиты от выхода за пределы.</summary>
+    private int _totalLevels = -1;
+
+    /// <summary>Сколько уровней реально лежит в Resources (считается один раз).</summary>
     private int GetTotalLevels()
     {
-        var all = Resources.LoadAll<LevelData>(_config.levelDataResourcesFolder);
-        return all != null ? all.Length : 0;
+        if (_totalLevels < 0)
+        {
+            var all = Resources.LoadAll<LevelData>(_config.levelDataResourcesFolder);
+            _totalLevels = all != null ? all.Length : 0;
+        }
+        return _totalLevels;
     }
 
-    private int ClampToExistingLevel(int levelNumber)
+    /// <summary>
+    /// Номер уровня не ограничен сверху: после последнего готового уровня игра идёт по кругу
+    /// (см. AssetLevelFor), а надпись продолжает расти — 101, 102, …
+    /// </summary>
+    private int ClampToExistingLevel(int levelNumber) => Mathf.Max(1, levelNumber);
+
+    /// <summary>
+    /// Какой файл уровня загрузить для номера n. До последнего готового уровня — сам n; дальше по кругу
+    /// с GameConfig.loopFromLevel до последнего (там уже открыто всё и сложность на потолке).
+    /// Пример при 100 уровнях и цикле с 71: 101 → 71, 130 → 100, 131 → 71.
+    /// </summary>
+    private int AssetLevelFor(int n)
     {
         int total = GetTotalLevels();
-        return total > 0 ? Mathf.Clamp(levelNumber, 1, total) : levelNumber;
+        if (total <= 0 || n <= total) return n;
+        int from = Mathf.Clamp(_config.loopFromLevel, 1, total);
+        return from + (n - total - 1) % (total - from + 1);
     }
 
     // ─────────────────────────────────────────
@@ -432,7 +451,7 @@ public class GameManager : MonoBehaviour
     {
         string path = _debugTestLevel > 0
             ? $"TestLevels/Level_{_debugTestLevel:D3}"
-            : $"{_config.levelDataResourcesFolder}/Level_{levelNumber:D3}";
+            : $"{_config.levelDataResourcesFolder}/Level_{AssetLevelFor(levelNumber):D3}";
         _levelData  = Resources.Load<LevelData>(path);
 
         if (_levelData == null)
@@ -871,8 +890,7 @@ public class GameManager : MonoBehaviour
     public void OnNextLevel()
     {
         UnsubscribeEvents();
-        // Если уровней больше не существует — остаёмся на последнем, чтобы не
-        // уйти в несуществующий Level_XXX (пока нет отдельного экрана "все уровни пройдены").
+        // После последнего готового уровня номер растёт дальше, а файлы уровней идут по кругу (AssetLevelFor)
         _levelNumber = ClampToExistingLevel(_levelNumber + 1);
         LoadLevel(_levelNumber);
     }

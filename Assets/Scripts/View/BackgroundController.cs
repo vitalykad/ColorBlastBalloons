@@ -129,13 +129,33 @@ public class BackgroundController : MonoBehaviour
         sr.sprite = _skySprite;
 
         // Масштаб и позиция — покрываем весь экран
+        FitSkyToCamera();
+    }
+
+    /// <summary>
+    /// Небо — ровно на весь кадр камеры. Объект неба лежит внутри UI-холста, а у холста свой масштаб
+    /// (на широком кадре, например 4:5, он меньше 1) — делим на масштаб родителя, иначе небо покрывает
+    /// только центральную полосу 9:16, а по бокам виден фон камеры.
+    /// </summary>
+    private void FitSkyToCamera()
+    {
+        if (_skyQuad == null || _cam == null) return;
         float h = _cam.orthographicSize * 2f;
         float w = h * _cam.aspect;
-        _skyQuad.transform.localScale = new Vector3(w, h, 1f);
-        _skyQuad.transform.position   = new Vector3(
-            _cam.transform.position.x,
-            _cam.transform.position.y,
-            10f); // позади всего
+        var   t = _skyQuad.transform;
+        Vector3 ps = t.parent != null ? t.parent.lossyScale : Vector3.one;
+        float px = Mathf.Abs(ps.x) > 1e-5f ? ps.x : 1f, py = Mathf.Abs(ps.y) > 1e-5f ? ps.y : 1f;
+        t.localScale = new Vector3(w / px, h / py, 1f);
+        t.position   = new Vector3(_cam.transform.position.x, _cam.transform.position.y, 10f); // позади всего
+    }
+
+    // Размер окна/камеры может поменяться в любой момент (запись видео, поворот, перераскладка) — подгоняем каждый кадр
+    private void LateUpdate()
+    {
+        if (_cam == null) return;
+        _camHeight = _cam.orthographicSize * 2f;
+        _camWidth  = _camHeight * _cam.aspect;
+        FitSkyToCamera();
     }
 
     /// <summary>Камера изменилась (перераскладка экрана) — небо снова на весь кадр.</summary>
@@ -145,9 +165,7 @@ public class BackgroundController : MonoBehaviour
         if (_cam == null) return;
         _camHeight = _cam.orthographicSize * 2f;
         _camWidth  = _camHeight * _cam.aspect;
-        if (_skyQuad == null) return;
-        _skyQuad.transform.localScale = new Vector3(_camWidth, _camHeight, 1f);
-        _skyQuad.transform.position   = new Vector3(_cam.transform.position.x, _cam.transform.position.y, 10f);
+        FitSkyToCamera();
     }
 
     private void UpdateSkyTexture()

@@ -287,12 +287,18 @@ public class GameConfig : ScriptableObject
     public int   sawtoothFromLevel   = 51;
     [Tooltip("Пик волны на первом уровне «пилы» (≈ уровень 50)")]
     public float sawtoothPeakStart   = 80f;
-    [Tooltip("На сколько шариков растёт пик за уровень")]
-    public float sawtoothPeakGrowth  = 0.3f;
+    [Tooltip("На сколько шариков растёт пик за уровень (1.0 — потолок достигается к уровню 71, с него начинается цикл уровней)")]
+    public float sawtoothPeakGrowth  = 1.0f;
     [Tooltip("Потолок пика — длиннее уровни не становятся")]
     public float sawtoothPeakMax     = 100f;
     [Tooltip("Множители волны по порядку: рост сложности, пик, затем уровень-передышка")]
     public float[] sawtoothWave      = { 0.75f, 0.85f, 0.95f, 1.0f, 0.65f };
+
+    [Header("Level loop")]
+    [Tooltip("После последнего готового уровня игра идёт по кругу с этого уровня до последнего. Выбран так, чтобы " +
+             "все механики уже были открыты (к 45-му) и сложность на потолке (пик «пилы» = sawtoothPeakMax к 71-му). " +
+             "Длина цикла (последний − этот + 1) кратна длине волны sawtoothWave — волны сложности не сбиваются.")]
+    public int loopFromLevel = 71;
 
     public int GetTotalTargetBalls(int level)
     {
