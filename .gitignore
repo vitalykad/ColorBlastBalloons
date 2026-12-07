@@ -1,0 +1,77 @@
+# ── Unity (стандартный шаблон github/gitignore) ──
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Ассеты-инструменты, которые Unity генерирует сама
+/[Aa]ssets/AssetStoreTools*
+/[Aa]ssets/Plugins/Editor/JetBrains*
+
+# Кеши и файлы IDE
+.vs/
+.vscode/
+.idea/
+.gradle/
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.lscache
+
+# Метафайлы для pdb/mdb отладки
+*.pdb.meta
+*.mdb.meta
+
+# Отчёты о сбоях
+sysinfo.txt
+
+# Сборки
+*.apk
+*.aab
+*.unitypackage
+*.app
+*_BackUpThisFolder_ButDontShipItWithYourGame/
+*_BurstDebugInformation_DoNotShip/
+crashlytics-build.properties
+
+# Автогенерация Addressables / Gradle
+/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+/[Aa]ssets/[Ss]treamingAssets/aa.meta
+/[Aa]ssets/[Ss]treamingAssets/aa/*
+
+# Ключи подписи — никогда в репозиторий
+*.keystore
+*.jks
+
+# ── Локальное для этого проекта ──
+.utmp/
+.claude/settings.local.json
+# Кандидаты в фоновую музыку (выбранный трек уже в Assets/Resources/Music)
+/MusicCandidates/
+
+# ОС
+.DS_Store
+Thumbs.db
+desktop.ini
+# Автосохранения сцен после сбоя Unity
+/[Aa]ssets/_Recovery/
+/[Aa]ssets/_Recovery.meta

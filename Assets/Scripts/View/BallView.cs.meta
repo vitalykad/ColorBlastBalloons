@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 7ee84274dafb1c24bae749b628bf4ea7
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - _starSprite: {fileID: 4815476061570213978, guid: 7137cf9192f56d2438ab94d33dde38be, type: 3}
+  - _blockSprite: {instanceID: 0}
+  - _bombSprite: {instanceID: 0}
+  - _paintRowSprite: {instanceID: 0}
+  - _paintColumnSprite: {instanceID: 0}
+  - _ballRenderer: {instanceID: 0}
+  - _starRenderer: {instanceID: 0}
+  - _boostRenderer: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

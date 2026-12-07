@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ec79de35918a3844ea3ea3e029ecb5ae, type: 3}
+  m_Name: GameConfig
+  m_EditorClassIdentifier: Assembly-CSharp::GameConfig
+  gameMode: 0
+  gravityDirection: 0
+  targetColumns: 9
+  rows: 13
+  minBallSizePx: 28
+  maxBallSizePx: 50
+  ballSpacingFraction: 0.05
+  columnRefillQueueSize: 50
+  colorRed: {r: 0.93, g: 0.23, b: 0.23, a: 1}
+  colorBlue: {r: 0.2, g: 0.47, b: 0.95, a: 1}
+  colorGreen: {r: 0.18, g: 0.75, b: 0.38, a: 1}
+  colorYellow: {r: 0.98, g: 0.82, b: 0.1, a: 1}
+  colorPurple: {r: 0.65, g: 0.35, b: 0.9, a: 1}
+  indestructibleFillMode: 2
+  boostSpawnRules:
+  - boostType: 1
+    minLevel: 3
+    minGroupSize: 14
+    maxGroupSize: 23
+  - boostType: 2
+    minLevel: 5
+    minGroupSize: 14
+    maxGroupSize: 23
+  - boostType: 3
+    minLevel: 8
+    minGroupSize: 24
+    maxGroupSize: 33
+  - boostType: 4
+    minLevel: 14
+    minGroupSize: 34
+    maxGroupSize: 0
+  - boostType: 6
+    minLevel: 20
+    minGroupSize: 34
+    maxGroupSize: 0
+  boostActivationMode: 1
+  minBallsPerTargetColor: 4
+  segmentMinPaints: 2
+  segmentMaxPaints: 4
+  levelStorageMode: 0
+  levelDataResourcesFolder: Levels
+  levelDataStreamingAssetsFolder: Levels
+  threeStarsQueueFraction: 0.5
+  twoStarsQueueFraction: 0.2
+  fallDuration: 0.35
+  paintFlashDuration: 0.25
+  explosionDuration: 0.1
+  boostExplosionDelay: 0.15
+  explosionBurstScale: 1.6
+  explosionBurstDuration: 0.5
+  starFlyDuration: 0.6
+  paintWaveStepDelay: 0.03
+  paintScalePeak: 1.5
+  paintScaleDuration: 0.3
+  flowThroughSpeed: 5
+  flowThroughScalePeak: 1.5
+  pointsPerBall: 10

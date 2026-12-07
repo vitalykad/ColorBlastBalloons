@@ -1,0 +1,5 @@
+Music
+-----
+"Happy Tune" by syncopika — https://opengameart.org/content/happy-tune
+Licensed under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/).
+Changes: trimmed trailing silence and made a seamless loop.

@@ -1,0 +1,640 @@
+fileFormatVersion: 2
+guid: 77cf750feddf0ee409f8c0ccb6c348e4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1020438693438732672
+    second: clouds2_0
+  - first:
+      213: -8018170414986114335
+    second: clouds2_1
+  - first:
+      213: 3190374740195609403
+    second: clouds2_2
+  - first:
+      213: 248304507839630045
+    second: clouds2_3
+  - first:
+      213: 9035501415928524874
+    second: clouds2_4
+  - first:
+      213: -5464114436596346470
+    second: clouds2_5
+  - first:
+      213: -4098598527461161636
+    second: clouds2_6
+  - first:
+      213: -5454268929225167553
+    second: clouds2_7
+  - first:
+      213: 1899183862392807464
+    second: clouds2_8
+  - first:
+      213: 5613517731972954283
+    second: clouds2_9
+  - first:
+      213: 7101752058033874162
+    second: clouds2_10
+  - first:
+      213: 5747162974782894067
+    second: clouds2_11
+  - first:
+      213: 7028898642451467414
+    second: clouds2_12
+  - first:
+      213: 5976728536298548535
+    second: clouds2_13
+  - first:
+      213: 4218004156306932996
+    second: clouds2_14
+  - first:
+      213: 2300219540564532366
+    second: clouds2_15
+  - first:
+      213: -2832037692135882307
+    second: clouds2_16
+  - first:
+      213: 6538901923489041548
+    second: clouds2_17
+  - first:
+      213: 1106760840250876695
+    second: clouds2_18
+  - first:
+      213: -8868601903238348698
+    second: clouds2_19
+  - first:
+      213: -4415970418127240849
+    second: clouds2_20
+  - first:
+      213: -5228462793403805775
+    second: clouds2_21
+  - first:
+      213: -8008311386534031372
+    second: clouds2_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: clouds2_0
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 666
+        width: 77
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 089ba7dc593592e00800000000000000
+      internalID: 1020438693438732672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clouds2_2
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 663
+        width: 49
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3b0db14cec764c20800000000000000
+      internalID: 3190374740195609403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clouds2_3
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 667
+        width: 132
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddac8e162a7227300800000000000000
+      internalID: 248304507839630045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clouds2_4
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 654
+        width: 93
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4075f76aac846d70800000000000000
+      internalID: 9035501415928524874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clouds2_5
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 657
+        width: 90
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a91579abed09b24b0800000000000000
+      internalID: -5464114436596346470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clouds2_6
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 655
+        width: 100
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c550db5ca5ade17c0800000000000000
+      internalID: -4098598527461161636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clouds2_7
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 544
+        width: 232
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3d651c8e4b8e44b0800000000000000
+      internalID: -5454268929225167553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clouds2_8
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 543
+        width: 193
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 820e31919a14b5a10800000000000000
+      internalID: 1899183862392807464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clouds2_9
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 537
+        width: 118
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba8ba92b2a837ed40800000000000000
+      internalID: 5613517731972954283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clouds2_10
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 531
+        width: 139
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f4220ebedd7e8260800000000000000
+      internalID: 7101752058033874162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clouds2_13
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 517
+        width: 141
+        height: 107
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73de30d00fa91f250800000000000000
+      internalID: 5976728536298548535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clouds2_15
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 521
+        width: 145
+        height: 105
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8cd2cc2c750cef10800000000000000
+      internalID: 2300219540564532366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clouds2_16
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 375
+        width: 218
+        height: 119
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db149b949b492b8d0800000000000000
+      internalID: -2832037692135882307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clouds2_17
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 377
+        width: 215
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8ccea2a7a8deba50800000000000000
+      internalID: 6538901923489041548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clouds2_18
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 370
+        width: 215
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 713677ece110c5f00800000000000000
+      internalID: 1106760840250876695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clouds2_19
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 377
+        width: 214
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 660002f8e856ce480800000000000000
+      internalID: -8868601903238348698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clouds2_20
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 43
+        width: 460
+        height: 276
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6184e03d4257b2c0800000000000000
+      internalID: -4415970418127240849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clouds2_21
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 59
+        width: 349
+        height: 241
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bfc1dd7ac4c077b0800000000000000
+      internalID: -5228462793403805775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clouds2_22
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 77
+        width: 351
+        height: 203
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ff4cea4933ccd090800000000000000
+      internalID: -8008311386534031372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: bf18ccbc179ecea47affcc057870fae2
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      clouds2_0: 1020438693438732672
+      clouds2_1: -8018170414986114335
+      clouds2_10: 7101752058033874162
+      clouds2_11: 5747162974782894067
+      clouds2_12: 7028898642451467414
+      clouds2_13: 5976728536298548535
+      clouds2_14: 4218004156306932996
+      clouds2_15: 2300219540564532366
+      clouds2_16: -2832037692135882307
+      clouds2_17: 6538901923489041548
+      clouds2_18: 1106760840250876695
+      clouds2_19: -8868601903238348698
+      clouds2_2: 3190374740195609403
+      clouds2_20: -4415970418127240849
+      clouds2_21: -5228462793403805775
+      clouds2_22: -8008311386534031372
+      clouds2_3: 248304507839630045
+      clouds2_4: 9035501415928524874
+      clouds2_5: -5464114436596346470
+      clouds2_6: -4098598527461161636
+      clouds2_7: -5454268929225167553
+      clouds2_8: 1899183862392807464
+      clouds2_9: 5613517731972954283
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
